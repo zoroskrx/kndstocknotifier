@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-29T12:33:56+00:00",
+  "last_checked_utc": "2026-11-29T20:52:57+00:00",
   "products": {
     "aston-martin-amr24-14-fernando-alonso": {
       "name": "Shop",
@@ -62,8 +62,8 @@
       "url": "https://1isto64.com/products/bmw-i7-xdrive60-mineral-white"
     },
     "bmw-i7-xdrive60-tanzanite-blue-metallic": {
-      "name": "Shop",
-      "sold_out": false,
+      "name": "View",
+      "sold_out": true,
       "url": "https://1isto64.com/products/bmw-i7-xdrive60-tanzanite-blue-metallic"
     },
     "bmw-m3-m-performance-touring-sao-paulo-yellow": {
