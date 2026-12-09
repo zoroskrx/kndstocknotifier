@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T19:47:50+00:00",
+  "last_checked_utc": "2026-12-09T04:44:55+00:00",
   "products": {
     "aston-martin-amr24-14-fernando-alonso": {
       "name": "Shop",
@@ -492,8 +492,8 @@
       "url": "https://1isto64.com/products/nissan-skyline-gt-r-r32-veilside-combat-c-i-white"
     },
     "nissan-skyline-gt-r-r34-tommykaira-r-z-millenium-jade": {
-      "name": "Shop",
-      "sold_out": false,
+      "name": "View",
+      "sold_out": true,
       "url": "https://1isto64.com/products/nissan-skyline-gt-r-r34-tommykaira-r-z-millenium-jade"
     },
     "nissan-skyline-kenmeri-liberty-walk-nissan-racing-75-concept": {
