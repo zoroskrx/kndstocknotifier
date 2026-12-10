@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T18:53:11+00:00",
+  "last_checked_utc": "2026-12-10T08:15:34+00:00",
   "products": {
     "aston-martin-amr24-14-fernando-alonso": {
       "name": "Shop",
@@ -72,8 +72,8 @@
       "url": "https://1isto64.com/products/bmw-m3-m-performance-touring-sao-paulo-yellow"
     },
     "bmw-m4-m-performance-daytona-violet": {
-      "name": "Shop",
-      "sold_out": false,
+      "name": "View",
+      "sold_out": true,
       "url": "https://1isto64.com/products/bmw-m4-m-performance-daytona-violet"
     },
     "bmw-m5-alpine-white": {
