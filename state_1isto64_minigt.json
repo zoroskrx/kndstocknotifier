@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T01:59:16+00:00",
+  "last_checked_utc": "2026-12-11T18:03:24+00:00",
   "products": {
     "aston-martin-amr24-14-fernando-alonso": {
       "name": "Shop",
@@ -282,8 +282,8 @@
       "url": "https://1isto64.com/products/lancia-delta-hf-integrale-evoluzione-1-1993-rallye-monte-carlo"
     },
     "lancia-stratos-hf-1975-rally-sanremo-winner-11": {
-      "name": "Shop",
-      "sold_out": false,
+      "name": "View",
+      "sold_out": true,
       "url": "https://1isto64.com/products/lancia-stratos-hf-1975-rally-sanremo-winner-11"
     },
     "lancia-stratos-hf-4-1978-rally-sanremo-winner": {
@@ -577,7 +577,7 @@
       "url": "https://1isto64.com/products/test"
     },
     "toleman-tg184-19-ayrton-senna-1984-monaco-grand-prix-2nd-place": {
-      "name": "F1",
+      "name": "Shop",
       "sold_out": false,
       "url": "https://1isto64.com/products/toleman-tg184-19-ayrton-senna-1984-monaco-grand-prix-2nd-place"
     },
