@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T18:03:24+00:00",
+  "last_checked_utc": "2026-12-12T09:27:57+00:00",
   "products": {
     "aston-martin-amr24-14-fernando-alonso": {
       "name": "Shop",
@@ -17,8 +17,8 @@
       "url": "https://1isto64.com/products/aston-martin-amr24-18-lance-stroll-2024-f1-2024-bahrain-gp"
     },
     "aston-martin-db10-spectre": {
-      "name": "Shop",
-      "sold_out": false,
+      "name": "View",
+      "sold_out": true,
       "url": "https://1isto64.com/products/aston-martin-db10-spectre"
     },
     "aston-martin-dbs-007-edition": {
@@ -282,8 +282,8 @@
       "url": "https://1isto64.com/products/lancia-delta-hf-integrale-evoluzione-1-1993-rallye-monte-carlo"
     },
     "lancia-stratos-hf-1975-rally-sanremo-winner-11": {
-      "name": "View",
-      "sold_out": true,
+      "name": "Shop",
+      "sold_out": false,
       "url": "https://1isto64.com/products/lancia-stratos-hf-1975-rally-sanremo-winner-11"
     },
     "lancia-stratos-hf-4-1978-rally-sanremo-winner": {
